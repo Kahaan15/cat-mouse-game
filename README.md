@@ -16,3 +16,7 @@ A pixel-art cat and mouse game made with Python and Pygame.
 pip install pygame
 python main.py
 ```
+
+## License
+
+MIT
